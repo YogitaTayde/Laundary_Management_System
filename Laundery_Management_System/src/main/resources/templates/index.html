@@ -1,0 +1,12 @@
+<form action="/create" method="post">
+    <input name="customerName" placeholder="Name"/>
+    <input name="phone" placeholder="Phone"/>
+
+    <input type="hidden" name="items[0].type" value="Shirt"/>
+    <input name="items[0].quantity" type="number"/>
+
+    <button>Create Order</button>
+</form>
+
+<a href="/orders-view">Orders</a>
+<a href="/dashboard-view">Dashboard</a>
